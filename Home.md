@@ -17,16 +17,16 @@ To try mod\_pywebsocket, please do:
 ```
 svn checkout http://pywebsocket.googlecode.com/svn/trunk/ pywebsocket-read-only
 ```
-and follow the instructions in [pywebsocket-read-only/src/README](http://code.google.com/p/pywebsocket/source/browse/trunk/src/README).
+and follow the instructions in [README](../blob/master/src/README).
 
 To run mod\_pywebsocket as an Apache HTTP Server extension module, please read comments in
-[pywebsocket-read-only/mod\_pywebsocket/\_\_init\_\_.py](http://code.google.com/p/pywebsocket/source/browse/trunk/src/mod_pywebsocket/__init__.py).
+[mod\_pywebsocket/\_\_init\_\_.py](../blob/master/src/mod_pywebsocket/__init__.py).
 
 To run mod\_pywebsocket as a standalone server (i.e., not using Apache HTTP Server), please
 read comments in
-[pywebsocket-read-only/mod\_pywebsocket/standalone.py](http://code.google.com/p/pywebsocket/source/browse/trunk/src/mod_pywebsocket/standalone.py).
+[mod\_pywebsocket/standalone.py](../blob/master/src/mod_pywebsocket/standalone.py).
 
-See TestingYourWebSocketImplementation for quick tutorial for testing your WebSocket implementation using pywebsocket.
+See [TestingYourWebSocketImplementation](TestingYourWebSocketImplementation) for quick tutorial for testing your WebSocket implementation using pywebsocket.
 
 ## Examples ##
 
@@ -42,7 +42,7 @@ We have a list for users and developers. Please join http://groups.google.com/gr
 
 ### Legal ###
 
-You must complete the [Individual Contributor License Agreement](http://code.google.com/legal/individual-cla-v1.0.html). You can do this online, and it only takes a minute. If you are contributing on behalf of a corporation, you must fill out the [Corporate Contributor License Agreement](http://code.google.com/legal/corporate-cla-v1.0.html) and send it to us as described on that page.
+You must complete the [Individual Contributor License Agreement](https://cla.developers.google.com/about/google-individual). You can do this online, and it only takes a minute. If you are contributing on behalf of a corporation, you must fill out the [Corporate Contributor License Agreement](https://cla.developers.google.com/about/google-corporate) and send it to us as described on that page.
 
 ### Nuts and bolts ###
 
@@ -50,4 +50,4 @@ Basically, we apply PEP-8 coding style guide http://www.python.org/dev/peps/pep-
 
 We use the shared Rietveld site hosted by Google AppEngine http://codereview.appspot.com for reviewing code. There's a list for watching review in Google Groups http://groups.google.com/group/pywebsocket-reviews and one for watching changes on bug tracker http://groups.google.com/group/pywebsocket-bugs.
 
-See also WebSocketProtocolSpec, a note for developer about WebSocket protocol design
+See also WebSocketProtocolSpec, a note for developer about WebSocket protocol design.
