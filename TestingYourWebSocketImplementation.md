@@ -3,8 +3,8 @@
 For example, to connect to ws://example.com:12345/test using HyBi 13 version protocol, and send three text frames "Hello", "foo", "bar" to it, run this:
 
 ```
-svn checkout http://pywebsocket.googlecode.com/svn/trunk/ pywebsocket-read-only
-cd pywebsocket-read-only/src
+git clone https://github.com/google/pywebsocket.git
+cd pywebsocket
 PYTHONPATH=. python example/echo_client.py -s example.com -p 12345 -r /test \
   -m Hello,foo,bar --protocol_version=hybi13 --origin=http://example.com:12345/ \
   --log-level=debug
@@ -15,8 +15,8 @@ PYTHONPATH=. python example/echo_client.py -s example.com -p 12345 -r /test \
 To launch pywebsocket standalone server on port 12345 with echo back service on /echo with HyBi 13, HyBi 08, HyBi 00 and Hixie 75 protocol support, run this:
 
 ```
-svn checkout http://pywebsocket.googlecode.com/svn/trunk/ pywebsocket-read-only
-cd pywebsocket-read-only/src
+git clone https://github.com/google/pywebsocket.git
+cd pywebsocket
 PYTHONPATH=. python mod_pywebsocket/standalone.py -p 12345 --allow-draft75 -d example --log-level debug
 ```
 
