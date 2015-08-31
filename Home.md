@@ -15,16 +15,16 @@ pywebsocket supports RFC 6455 (and [some legacy protocols](WebSocketProtocolSpec
 
 To try mod\_pywebsocket, please do:
 ```
-svn checkout http://pywebsocket.googlecode.com/svn/trunk/ pywebsocket-read-only
+git clone https://github.com/google/pywebsocket.git
 ```
-and follow the instructions in [README](../blob/master/src/README).
+and follow the instructions in [README](../blob/master/README).
 
 To run mod\_pywebsocket as an Apache HTTP Server extension module, please read comments in
-[mod\_pywebsocket/\_\_init\_\_.py](../blob/master/src/mod_pywebsocket/__init__.py).
+[mod\_pywebsocket/\_\_init\_\_.py](../blob/master/mod_pywebsocket/__init__.py).
 
 To run mod\_pywebsocket as a standalone server (i.e., not using Apache HTTP Server), please
 read comments in
-[mod\_pywebsocket/standalone.py](../blob/master/src/mod_pywebsocket/standalone.py).
+[mod\_pywebsocket/standalone.py](../blob/master/mod_pywebsocket/standalone.py).
 
 See [TestingYourWebSocketImplementation](TestingYourWebSocketImplementation) for quick tutorial for testing your WebSocket implementation using pywebsocket.
 
@@ -46,8 +46,14 @@ You must complete the [Individual Contributor License Agreement](https://cla.dev
 
 ### Nuts and bolts ###
 
-Basically, we apply PEP-8 coding style guide http://www.python.org/dev/peps/pep-0008/ to Python code in this project and in some case we follow some rules from Google Python style guide http://google-styleguide.googlecode.com/svn/trunk/pyguide.html if they don't conflict with PEP-8.
+Basically, we apply [PEP-8 coding style guide](https://www.python.org/dev/peps/pep-0008/) to Python code in this project and in some case we follow some rules from [Google Python style guide](https://google-styleguide.googlecode.com/svn/trunk/pyguide.html) if they don't conflict with PEP-8.
 
-We use the shared Rietveld site hosted by Google AppEngine http://codereview.appspot.com for reviewing code. There's a list for watching review in Google Groups http://groups.google.com/group/pywebsocket-reviews and one for watching changes on bug tracker http://groups.google.com/group/pywebsocket-bugs.
+We use pull requests for reviewing code. Please send a pull request and get lgtm. See [CodeReviewInstruction](CodeReviewInstruction) for more details.
 
-See also WebSocketProtocolSpec, a note for developer about WebSocket protocol design.
+See also [WebSocketProtocolSpec](WebSocketProtocolSpec), a note for developer about WebSocket protocol design.
+
+### Watching reviews and bugs ###
+
+[Watch pywebsocket repository on GitHub](https://help.github.com/articles/watching-repositories/) to watch reviews and bug issues.
+
+OBSOLETE: [pywebsocket-reviews](https://groups.google.com/group/pywebsocket-reviews) and [pywebsocket-bugs](https://groups.google.com/group/pywebsocket-bugs) are no longer used after pywebsocket is migrated to GitHub in August 2015.
