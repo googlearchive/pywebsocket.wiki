@@ -2,7 +2,9 @@
 
 pywebsocket uses pull requests for reviewing.
 
-For how to create and send pull requests, see for example [Using pull requests](https://help.github.com/articles/using-pull-requests/).
+1. Fork pywebsocket, create a branch, commit modifications, and create/send a pull request. For how to create and send pull requests, see for example [Using pull requests](https://help.github.com/articles/using-pull-requests/).
+2. Get an LGTM from the collaborators of pywebsocket.
+3. The collaborators of pywebsocket merge the pull request.
 
 # Run all unit tests #
 
