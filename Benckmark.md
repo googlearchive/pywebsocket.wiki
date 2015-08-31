@@ -2,16 +2,13 @@
 
   * Checkout the latest pywebsocket
 ```
-$ svn checkout https://pywebsocket.googlecode.com/svn/trunk
+$ git clone https://github.com/google/pywebsocket.git
+$ cd pywebsocket
 ```
   * Open `setup.py` using some editor and set `_USE_FAST_MASKING` to `True`
   * Build the extension
 ```
 $ ./setup.py build_ext --inplace
-```
-  * Move to `src/`
-```
-$ cd src
 ```
   * Launch pywebsocket
 ```
