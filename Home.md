@@ -3,13 +3,13 @@
 
 ## What is it? ##
 
-The pywebsocket project aims to provide a [WebSocket](http://tools.ietf.org/html/rfc6455) standalone server and a WebSocket extension for [Apache HTTP Server](http://httpd.apache.org/), mod\_pywebsocket.
+The pywebsocket project aims to provide a [WebSocket](https://tools.ietf.org/html/rfc6455) standalone server and a WebSocket extension for [Apache HTTP Server](https://httpd.apache.org/), mod\_pywebsocket.
 
 pywebsocket is intended for **testing** or **experimental** purposes. To run with Apache HTTP Server, [mod\_python](http://www.modpython.org/) is required. For wss, mod\_ssl is also required.
 
 pywebsocket supports RFC 6455 (and [some legacy protocols](WebSocketProtocolSpec.md)) and the following extension.
 
-  * [WebSocket Per-message Compression (permessage-deflate)](http://tools.ietf.org/html/draft-ietf-hybi-permessage-compression-17)
+  * [WebSocket Per-message Compression (permessage-deflate)](https://tools.ietf.org/html/draft-ietf-hybi-permessage-compression-17)
 
 ## How can I use it? ##
 
@@ -32,11 +32,11 @@ See [TestingYourWebSocketImplementation](TestingYourWebSocketImplementation) for
 
 The following is a list of **third party** examples.
 
-  * http://code.google.com/p/websocket-sample/
+  * https://code.google.com/p/websocket-sample/
 
 ## Questions or suggestions? ##
 
-We have a list for users and developers. Please join http://groups.google.com/group/pywebsocket.
+We have a list for users and developers. Please join https://groups.google.com/group/pywebsocket.
 
 ## For developers who intend to contribute to pywebsocket ##
 
