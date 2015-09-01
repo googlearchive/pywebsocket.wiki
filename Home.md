@@ -7,7 +7,7 @@ The pywebsocket project aims to provide a [WebSocket](https://tools.ietf.org/htm
 
 pywebsocket is intended for **testing** or **experimental** purposes. To run with Apache HTTP Server, [mod\_python](http://www.modpython.org/) is required. For wss, mod\_ssl is also required.
 
-pywebsocket supports RFC 6455 (and [some legacy protocols](WebSocketProtocolSpec.md)) and the following extension.
+pywebsocket supports RFC 6455 (and [some legacy protocols](WebSocketProtocolSpec)) and the following extension.
 
   * [WebSocket Per-message Compression (permessage-deflate)](https://tools.ietf.org/html/draft-ietf-hybi-permessage-compression-17)
 
